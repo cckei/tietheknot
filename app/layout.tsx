@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: '%s — tietheknot.florist',
   },
   description:
-    'A quiet boutique of preserved and dried florals, composed by hand in small batches. Taipei, est. 2024.',
+    'A quiet boutique of preserved and dried florals, composed by hand in small batches. Hong Kong, est. 2018.',
   openGraph: {
     siteName: 'tietheknot.florist',
     locale: 'en_US',

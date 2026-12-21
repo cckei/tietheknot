@@ -73,7 +73,10 @@ export default async function HomePage() {
             </Display>
             <div className="w-9 h-px bg-rule mb-8" />
             <div className="flex flex-col gap-[22px]">
-            <Body size={14} style={{ lineHeight: 1.78 }}>Founded in 2018, tietheknot.florist creates art-led dried floral pieces designed for everyday living. The brand is rooted in an appreciation for the quiet beauty of plants in all their states. By combining natural dried flowers, preserved botanicals and pressed elements, each piece is thoughtfully composed with careful attention to detail. The works are created to sit gently within a space — whether as home décor, a personal collection, or a considered gift.</Body>
+            <Body size={14} style={{ lineHeight: 1.78 }}>We&apos;ve been making dried floral pieces by hand since 2018.</Body>
+            <Body size={14} style={{ lineHeight: 1.78 }}>It started with a simple love of plants. Not only when they&apos;re in full bloom, but in every state after, when the colours soften and the shapes settle into something quieter.</Body>
+            <Body size={14} style={{ lineHeight: 1.78 }}>Each piece brings together naturally dried flowers, preserved botanicals and pressed elements. We take our time over every one, placing each stem with care until the whole composition feels right.</Body>
+            <Body size={14} style={{ lineHeight: 1.78 }}>They&apos;re made to be lived with. On a shelf at home, as part of a collection you add to over the years, or wrapped up for someone you&apos;ve been thinking of.</Body>
             </div>
             <div className="flex gap-4 mt-11 flex-wrap">
               <Link href="/shop" className="no-underline"><OutlineBtn invert>Shop the collection</OutlineBtn></Link>
